@@ -1,0 +1,22 @@
+Extreme Cases Report
+===================
+
+Total negative reduction cases: 2
+Total few points cases: 0
+Total low IoU cases: 0
+
+Details of negative reduction cases:
+==================================
+
+Case 1:
+  Original points: 12
+  Cleaned points: 13
+  Point increase: 8.33%
+  Annotation ID: 48
+
+Case 2:
+  Original points: 16
+  Cleaned points: 17
+  Point increase: 6.25%
+  Annotation ID: 403
+
